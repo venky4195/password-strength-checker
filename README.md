@@ -13,8 +13,16 @@ A lightweight Python command-line tool that evaluates the strength of a password
 
 ## How to Run
 
+1. Clone this repository and open the folder:
+   ```bash
+   git clone https://github.com/venky4195/password-strength-checker.git
+   cd password-strength-checker
+   ```
 
-
+2. Run the script in your terminal:
+   ```bash
+   python3 password_checker.py
+   ```
 
 ## Example Usage
 ```text
